@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estás en tu derecho — Las normas peruanas, en palabras claras</title>
+<meta name="description" content="Te explicamos normas peruanas en lenguaje claro, sin cambiar lo que dicen y siempre citando la fuente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F8F7F4;--ink:#1B1A17;--ink2:#4A4740;--ink3:#5F5B52;--line:#E3E0D8;--teal:#0E6B6B;--teal-d:#0A4F4F;--teal-l:#DDF0EF;--card:#FFFFFF;--amber-bg:#FBEBD3;--amber-line:#EFD3A8;--amber:#7A3705}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.6}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;margin:0}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1216px;margin:0 auto;padding:0 32px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;color:var(--ink);text-decoration:none}
+.brand .logo{width:36px;height:36px;border-radius:9px;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center}
+.brand b{display:block;font-family:Newsreader,Georgia,serif;font-size:21px;font-weight:600;line-height:1.15}
+.brand small{display:block;font-size:12px;font-weight:500;color:var(--ink3);line-height:1.3}
+nav.main{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+nav.main a.l{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:15px;font-weight:500;color:var(--ink2);text-decoration:none}
+nav.main a.l:hover{color:var(--ink);box-shadow:inset 0 -2px 0 var(--teal)}
+nav.main a.l[aria-current="page"]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--teal)}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font:inherit;font-size:16px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid var(--teal)}
+.btn.p{background:var(--teal);color:#fff}.btn.p:hover{background:var(--teal-d)}
+.btn.s{background:#fff;color:var(--teal-d)}.btn.s:hover{background:#F1EFEA}
+nav.main .btn{min-height:44px;margin-left:8px;font-size:15px;padding:0 18px;border-radius:10px}
+/* hero */
+.hero{padding:64px 0 56px}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.eyebrow{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+.hero h1{font-weight:500;font-size:50px;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin-bottom:18px}
+.hero p.lead{margin:0 0 28px;font-size:19px;line-height:1.6;color:var(--ink2);max-width:560px;text-wrap:pretty}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 34px rgba(27,26,23,.07)}
+.demo .tag{display:inline-block;margin-bottom:14px;padding:3px 10px;border-radius:999px;background:#ECEAE4;color:#3A3833;font-size:12px;font-weight:600}
+.demo .lbl{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.demo .orig{margin:0 0 16px;padding:12px 14px;background:#F1EFEA;border-radius:10px;font-size:14px;line-height:1.55;color:var(--ink2)}
+.demo .claro{margin:0 0 14px;padding:12px 14px;background:var(--teal-l);border-radius:10px;font-size:15px;line-height:1.55;color:#073B3B;font-weight:500}
+.demo .src{display:inline-block;padding:3px 9px;border-radius:6px;background:#fff;border:1px solid #C0DEDC;color:var(--teal-d);font-size:12px;font-weight:500}
+.arrow{display:flex;align-items:center;gap:8px;margin:-6px 0 8px;color:var(--teal);font-size:13px;font-weight:600}
+/* sections */
+section.s{padding:0 0 64px}
+section.s h2{font-weight:500;font-size:32px;letter-spacing:-.01em;margin-bottom:6px}
+section.s .sub{margin:0 0 24px;max-width:680px;font-size:17px;line-height:1.55;color:var(--ink2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.card h3{font-size:22px;font-weight:600;line-height:1.25;margin-bottom:6px}
+.card p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}
+.num{width:36px;height:36px;border-radius:50%;background:var(--teal-l);color:var(--teal-d);display:flex;align-items:center;justify-content:center;font-weight:600;margin-bottom:12px}
+.ico{width:40px;height:40px;border-radius:10px;background:var(--teal-l);color:var(--teal-d);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+/* diccionario */
+.dict-bar{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-bottom:16px}
+.dict-bar input{flex:1;min-width:240px;height:48px;border:1px solid #CFCBC1;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.dict-bar input::placeholder{color:var(--ink3)}
+#dictEstado{font-size:14px;color:var(--ink3)}
+#dictEstado.warn{color:var(--amber)}
+#dictLista{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.term h3{font-size:22px;font-weight:600}
+.term .exp{margin:0;font-size:15px;line-height:1.55}
+.term .norma{margin:0;padding:10px 12px;background:#F1EFEA;border-radius:8px;font-size:13px;line-height:1.5;color:var(--ink2)}
+.term .norma b{display:block;margin-bottom:2px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.term .src{margin:0;font-size:12px;color:var(--teal-d);font-weight:500}
+.badge{align-self:flex-start;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.badge.auto{background:var(--amber-bg);color:var(--amber)}
+.badge.ok{background:var(--teal-l);color:var(--teal-d)}
+.vacio{grid-column:1/-1;padding:24px;background:#fff;border:1px dashed #CFCBC1;border-radius:14px;color:var(--ink2)}
+/* aviso */
+.aviso{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:14px;padding:22px 28px}
+.aviso p{margin:0;font-size:17px;line-height:1.55;color:#3A2A14;max-width:820px}
+.aviso ul{margin:10px 0 0;padding-left:20px;font-size:15px;color:#3A2A14}
+footer.f{border-top:1px solid var(--line);background:#fff;margin-top:16px}
+footer.f .wrap{padding-top:24px;padding-bottom:28px;font-size:13px;line-height:1.55;color:var(--ink3)}
+#chatAviso{display:none;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;max-width:min(560px,calc(100vw - 32px));background:#fff;border:1px solid var(--amber-line);border-radius:12px;padding:14px 18px;box-shadow:0 12px 36px rgba(27,26,23,.18);font-size:14px;color:#3A2A14}
+@media (max-width:900px){.hero .grid{grid-template-columns:1fr;gap:32px}.hero h1{font-size:38px}.hero{padding-top:40px}}
+@media (max-width:560px){.wrap{padding:0 18px}nav.main a.l{padding:0 8px}.hero h1{font-size:32px}.hero p.lead{font-size:17px}section.s h2{font-size:27px}}
+.drop{display:flex;flex-direction:column;align-items:center;gap:6px;padding:36px 20px;text-align:center;background:#fff;border:2px dashed #B8C9C7;border-radius:16px;color:var(--teal-d);cursor:pointer}
+.drop:hover,.drop:focus-within{background:var(--teal-l);border-color:var(--teal)}
+.drop .mini{font-size:14px;color:var(--ink2);max-width:480px}
+input.sr:focus-visible + p,input.sr:focus-visible{outline:none}
+h1:focus{outline:none}
+.cards.c4{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#/inicio">
+<span class="logo"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg></span>
+<span><b>Estás en tu derecho</b><small>Normas peruanas en palabras claras</small></span>
+</a>
+<nav class="main" aria-label="Principal">
+<a class="l" href="#/inicio" data-nav="inicio">Inicio</a>
+<a class="l" href="#/diccionario" data-nav="diccionario">Diccionario</a>
+<a class="l" href="#/subir" data-nav="subir">Subir un PDF</a>
+<button type="button" class="btn p" data-abrir-chat>Preguntar al asistente</button>
+</nav>
+</div>
+</header>
+
+<main id="contenido">
+<div data-view="inicio">
+<section class="hero">
+<div class="wrap grid">
+<div>
+<p class="eyebrow">Para que conozcas tus derechos</p>
+<h1>Las normas te afectan. Aquí puedes entenderlas.</h1>
+<p class="lead">Directivas, resoluciones y convenios están escritos para especialistas. Te los explicamos en palabras claras, <strong>sin cambiar lo que dicen</strong> y diciéndote siempre de qué apartado y página sale cada cosa.</p>
+<div class="cta">
+<button type="button" class="btn p" data-abrir-chat>
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>
+Preguntar al asistente</button>
+<a class="btn s" href="#/subir">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M12 18v-6M9.5 14.5L12 12l2.5 2.5"/></svg>
+Subir un PDF</a>
+</div>
+</div>
+<aside class="demo" aria-label="Ejemplo de cómo explicamos un término">
+<span class="tag">Ejemplo basado en una ley cargada</span>
+<p class="lbl">Lo que dice la norma</p>
+<p class="orig">«Toda persona capaz civilmente que haya fallecido y de la que se pueda extraer órganos o tejidos para su posterior trasplante con fines terapéuticos.»</p>
+<div class="arrow"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>Lo explicamos así</div>
+<p class="claro">Donante cadavérico: persona que, teniendo capacidad civil, ha fallecido y de la que se pueden extraer órganos o tejidos para trasplante con fines terapéuticos.</p>
+<span class="src">Ley 31756 · Artículo 2 · pág. 1</span>
+</aside>
+</div>
+</section>
+
+<section class="s" id="como-funciona">
+<div class="wrap">
+<h2>Cómo funciona</h2>
+<p class="sub">Cuatro pasos entre el documento oficial y la explicación que lees.</p>
+<div class="cards">
+<div class="card"><div class="num">1</div><h3>Leer</h3><p>Sacamos el texto y las secciones del PDF. Si es un escaneo, lo leemos con reconocimiento óptico (OCR) y te avisamos.</p></div>
+<div class="card"><div class="num">2</div><h3>Simplificar</h3><p>Damos la idea central y explicamos cada tecnicismo, con el texto original al lado.</p></div>
+<div class="card"><div class="num">3</div><h3>Relacionar</h3><p>Indicamos qué otras normas modifica, deroga o cita.</p></div>
+<div class="card"><div class="num">4</div><h3>Verificar</h3><p>Revisamos cifras, plazos y normas citadas. Lo que no pasa la verificación no se muestra, y te decimos qué falta y por qué.</p></div>
+</div>
+</div>
+</section>
+
+<section class="s" id="compromisos">
+<div class="wrap">
+<h2>Nuestros compromisos</h2>
+<p class="sub">Una herramienta que explica leyes tiene que ser honesta con lo que puede y no puede hacer.</p>
+<div class="cards">
+<div class="card"><div class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>Misma forma, lenguaje más simple</h3><p>No cambiamos el sentido: conservamos cifras, plazos, condiciones y excepciones. Solo simplificamos las palabras.</p></div>
+<div class="card"><div class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg></div><h3>Siempre con fuente</h3><p>Cada respuesta indica la norma, el apartado y la página de donde sale, junto con el texto original.</p></div>
+<div class="card"><div class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div><h3>Te avisamos cuando algo falla</h3><p>Si omitimos un apartado, un término o una norma, lo decimos: qué es, de qué norma y por qué no se muestra.</p></div>
+<div class="card"><div class="ico"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></div><h3>Informativo, no asesoría legal</h3><p>Explicamos documentos. Para decidir qué hacer en tu caso, consulta a un abogado o a la Defensoría del Pueblo.</p></div>
+</div>
+</div>
+</section>
+
+
+<section class="s" id="aprende">
+<div class="wrap">
+<div class="card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:28px 32px">
+<div style="max-width:700px"><h2 style="font-size:28px;margin-bottom:6px">Aprende el lenguaje de las normas</h2>
+<p class="sub" style="margin:0">Cada norma trae términos técnicos. En el diccionario los explicamos con palabras claras y te mostramos qué dice la norma y de dónde sale.</p></div>
+<a class="btn p" href="#/diccionario">Explorar el diccionario</a>
+</div></div></section>
+
+<section class="s" id="consideraciones">
+<div class="wrap">
+<div class="aviso">
+<div>
+<p><strong>Explica documentos, no reemplaza a un abogado.</strong> Esto es un prototipo: solo incluye un conjunto pequeño de normas, y las explicaciones las genera una IA. Está pensado para ampliarse a más normas y más temas.</p>
+<ul>
+<li>Si una norma era un escaneo, puede haber errores de lectura: compárala con el PDF.</li>
+<li>Las explicaciones automáticas del diccionario aún no han sido revisadas por una persona experta.</li>
+<li>Una norma que no pasa la verificación se omite y el asistente te lo dice.</li>
+</ul>
+</div>
+<button type="button" class="btn s" style="border-color:#7A3705;color:#7A3705" data-abrir-chat>Hablar con el asistente</button>
+</div>
+</div>
+</section>
+</div><div data-view="diccionario" hidden>
+<section class="s" style="padding-top:48px">
+<div class="wrap">
+<h1 style="font-weight:500;font-size:40px;letter-spacing:-.01em;margin-bottom:8px" tabindex="-1">Diccionario</h1>
+<p class="sub">Los términos técnicos que aparecen en las normas, explicados en palabras claras. Debajo de cada explicación está lo que dice la norma y de dónde sale.</p>
+<div class="dict-bar">
+<label for="dictBuscar" class="sr">Buscar un término</label>
+<input id="dictBuscar" type="search" placeholder="Buscar un término (por ejemplo: historia clínica)" autocomplete="off">
+<span id="dictEstado" role="status" aria-live="polite">Cargando términos…</span>
+</div>
+<div id="dictLista"></div>
+</div>
+</section>
+</div>
+<div data-view="subir" hidden>
+<section class="s" style="padding-top:48px"><div class="wrap" style="max-width:860px;margin:0 auto">
+<h1 style="font-weight:500;font-size:40px;letter-spacing:-.01em;margin-bottom:8px" tabindex="-1">Subir un PDF</h1>
+<p class="sub">Sube una norma en PDF y recibe una ficha con la idea central, lo que cambia, a quién afecta y los términos explicados, siempre con la fuente.</p>
+<div class="aviso" style="margin-bottom:20px"><p><strong>Vista previa del prototipo.</strong> Esta pantalla todavía no procesa archivos nuevos: las normas que ves en el asistente las cargó el equipo desde una carpeta. En la versión ampliada, este botón enviaría el PDF al mismo proceso de lectura, simplificación y verificación. <strong>El archivo que elijas aquí no se envía a ningún lugar.</strong></p></div>
+<label class="drop" for="pdfInput">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M12 18v-6M9.5 14.5L12 12l2.5 2.5"/></svg>
+<span><strong>Haz clic para elegir un PDF</strong></span><span class="mini">Si es un escaneo, lo leeremos con OCR y te avisaremos que puede haber errores de lectura.</span>
+</label>
+<input id="pdfInput" class="sr" type="file" accept="application/pdf,.pdf">
+<p id="pdfEstado" role="status" aria-live="polite" style="margin:14px 0 0;color:var(--ink2)"></p>
+<h2 style="font-size:24px;margin:32px 0 10px">Qué recibirás</h2>
+<div class="cards c4">
+<div class="card"><h3>Idea central</h3><p>De qué trata la norma, en pocas palabras.</p></div>
+<div class="card"><h3>Qué cambia y a quién afecta</h3><p>Los efectos prácticos, sin cambiar el sentido del texto.</p></div>
+<div class="card"><h3>Términos y fuentes</h3><p>Cada término con lo que dice la norma, y cada dato con su apartado y página.</p></div>
+<div class="card"><h3>Avisos</h3><p>Si algo no se pudo verificar, te decimos qué se omitió y por qué.</p></div>
+</div>
+</div></section></div>
+</main>
+
+<footer class="f"><div class="wrap"><a href="#/consideraciones" style="margin-right:12px">Consideraciones</a>Prototipo universitario (Universidad del Pacífico). Las explicaciones son didácticas: no reemplazan el texto oficial ni la asesoría legal.</div></footer>
+
+<div id="chatAviso" role="alert"></div>
+
+<script>
+/* ============ CONFIGURACIÓN (lo único que hay que editar) ============ */
+window.EETD = {
+  N8N_URL: "https://tallerhd.app.n8n.cloud",                    // base de tu n8n, sin barra final (la misma que usas en Typebot)
+  API_KEY: "aCA5nDE829r2YfRKIlVpo9JOPKvVxxnh",  // la clave x-api-key del webhook
+  TYPEBOT_ID: "est-s-en-tu-derecho-chatbot-pmv-qp05zzp"                   // el identificador público del Typebot (después de pulsar «Publish»)
+};
+</script>
+
+<script type="module">
+const C = window.EETD;
+const sinConfigurar = (v) => !v || /TU-/.test(v);
+const aviso = document.getElementById('chatAviso');
+let listo = false, Typebot = null;
+
+if (!sinConfigurar(C.TYPEBOT_ID)) {
+  try {
+    ({ default: Typebot } = await import('https://cdn.jsdelivr.net/npm/@typebot.io/js@0/dist/web.js'));
+    Typebot.initBubble({
+      typebot: C.TYPEBOT_ID,
+      previewMessage: { message: '¿Dudas sobre una norma? Pregúntame.', autoShowDelay: 5000 },
+      theme: { chatWindow: { maxWidth: '680px', maxHeight: '92vh' }, button: { size: 'large', backgroundColor: '#0E6B6B', iconColor: '#FFFFFF' }, previewMessage: { backgroundColor: '#FFFFFF', textColor: '#1B1A17' } },
+    });
+    listo = true;
+  } catch (e) { console.error('No se pudo cargar Typebot', e); }
+}
+function abrirChat() {
+  if (listo && Typebot) { Typebot.open(); return; }
+  aviso.textContent = 'El asistente aún no está conectado en esta copia de la página (falta el identificador de Typebot).';
+  aviso.style.display = 'block';
+  setTimeout(() => { aviso.style.display = 'none'; }, 5000);
+}
+document.querySelectorAll('[data-abrir-chat]').forEach((b) => b.addEventListener('click', abrirChat));
+
+/* ============ DICCIONARIO ============ */
+// Copia guardada en la página: solo se muestra si no se puede leer la base de datos, y se avisa.
+const RESPALDO = [
+  {"termino": "APAFA", "explicacion": "asociación de padres de familia, instancia de participación institucional de los padres.", "texto_norma": null, "fuente": "Ley 31498 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "boletín informativo", "explicacion": "documento que difunde los principios de sana convivencia y la proscripción de la violencia, que debe entregarse al inicio del año escolar.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Consejo Educativo Institucional (Conei)", "explicacion": "órgano de la institución que acuerda sanciones, elabora planes de convivencia y atiende las denuncias.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Consentimiento informado", "explicacion": "derecho de la persona a recibir información antes de declarar su voluntad.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Defensoría del Pueblo", "explicacion": "institución que hace seguimiento y supervisión del cumplimiento de las obligaciones de la ley y recibe información mensual de las instituciones.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Documento nacional de identidad (DNI)", "explicacion": "documento oficial donde se puede consignar la voluntad sobre la donación.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Donación de órgano o tejido", "explicacion": "acto voluntario y altruista de ceder órganos o tejidos para trasplante.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Donante cadavérico", "explicacion": "persona fallecida de la que pueden extraerse órganos o tejidos para trasplante.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "enfermedades raras o huérfanas", "explicacion": "enfermedades con baja frecuencia, que pueden causar muerte o invalidez y que suelen ser difíciles de diagnosticar y de hacer seguimiento.", "texto_norma": null, "fuente": "Ley 29698 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Ley 28628", "explicacion": "la ley que regula la participación de las asociaciones de padres de familia en las instituciones educativas públicas.", "texto_norma": null, "fuente": "Ley 31498 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Medicamentos huérfanos", "explicacion": "fármacos que se usan para prevenir, diagnosticar o tratar las enfermedades raras o huérfanas.", "texto_norma": null, "fuente": "Ley 29698 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Ministerio de Educación", "explicacion": "entidad del Estado que define funciones, elabora directivas, diseña el boletín informativo y supervisa el cumplimiento de la ley.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Poder Ejecutivo", "explicacion": "el órgano del Estado facultado para dictar las medidas necesarias para garantizar el diagnóstico y la educación sobre estas enfermedades.", "texto_norma": null, "fuente": "Ley 29698 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "profesional de Psicología", "explicacion": "profesional con formación en psicología encargado de la prevención y el tratamiento de casos de acoso y violencia en la institución educativa.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Registro de Dirigentes", "explicacion": "registro donde deben inscribirse los dirigentes de las organizaciones de padres para participar.", "texto_norma": null, "fuente": "Ley 31498 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Registro Nacional de Identificación y Estado Civil (Reniec)", "explicacion": "entidad encargada del registro de identidad que coordina con el Ministerio de Salud.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "reglamento", "explicacion": "norma que el Ministerio de Educación debe elaborar para desarrollar la presente Ley en el plazo señalado.", "texto_norma": null, "fuente": "Ley 29719 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Trasplante de órganos y tejidos", "explicacion": "recurso terapéutico usado cuando otros recursos son insuficientes y que busca beneficio médico.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "UGEL", "explicacion": "unidad de gestión educativa local, instancia administrativa educativa a nivel local.", "texto_norma": null, "fuente": "Ley 31498 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Unidades de procura de órganos o tejidos", "explicacion": "unidades que el Ministerio de Salud organiza y fortalece en los establecimientos de salud.", "texto_norma": null, "fuente": "Ley 31756 (sin definición literal en la norma; explicación general automática)", "validado": false},
+  {"termino": "Viceministro de Educación Básica", "explicacion": "autoridad que puede declarar, mediante resolución fundada, que un material vulnera los principios del artículo 2.", "texto_norma": null, "fuente": "Ley 31498 (sin definición literal en la norma; explicación general automática)", "validado": false},
+];
+let terminos = [];
+const lista = document.getElementById('dictLista'), estado = document.getElementById('dictEstado'), buscar = document.getElementById('dictBuscar');
+const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+
+function pintar() {
+  const q = norm(buscar.value).trim();
+  const vis = terminos.filter((t) => !q || norm(t.termino).includes(q) || norm(t.explicacion).includes(q));
+  lista.replaceChildren();
+  if (!vis.length) lista.append(el('div', 'vacio', terminos.length ? 'No hay términos que coincidan con tu búsqueda.' : 'Todavía no hay términos cargados.'));
+  for (const t of vis) {
+    const c = el('article', 'term');
+    c.append(el('h3', '', t.termino));
+    c.append(el('span', 'badge ' + (t.validado ? 'ok' : 'auto'), t.validado ? 'Revisado por una persona' : 'Explicación automática · aún no validada'));
+    c.append(el('p', 'exp', t.explicacion));
+    if (t.texto_norma) { const n = el('p', 'norma'); n.append(el('b', '', 'Lo que dice la norma')); n.append(document.createTextNode('«' + t.texto_norma + '»')); c.append(n); }
+    if (t.ejemplo) c.append(el('p', 'exp', 'Ejemplo: ' + t.ejemplo));
+    if (t.fuente) c.append(el('p', 'src', 'Fuente: ' + t.fuente));
+    lista.append(c);
+  }
+}
+buscar.addEventListener('input', pintar);
+
+async function cargarDiccionario() {
+  if (sinConfigurar(C.N8N_URL)) { terminos = RESPALDO; estado.textContent = 'Mostrando una copia guardada en la página (falta conectar la base de datos).'; estado.className = 'warn'; return pintar(); }
+  try {
+    const r = await fetch(C.N8N_URL.replace(/\/$/, '') + '/webhook/dictamenes-chat', {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'x-api-key': C.API_KEY }, body: JSON.stringify({ accion: 'glosario' }),
+    });
+    const d = await r.json();
+    if (!r.ok || !d.ok || !Array.isArray(d.terminos)) throw new Error('respuesta inválida');
+    terminos = d.terminos;
+    estado.textContent = terminos.length + ' término(s) cargados desde la base de datos.';
+    estado.className = '';
+  } catch (e) {
+    console.error(e);
+    terminos = RESPALDO;
+    estado.textContent = 'No pudimos conectar con la base de datos. Mostramos una copia guardada en la página, que puede estar desactualizada.';
+    estado.className = 'warn';
+  }
+  pintar();
+}
+cargarDiccionario();
+
+/* ============ VISTAS (pestañas dentro de la misma página) ============ */
+const vistas = [...document.querySelectorAll('[data-view]')];
+const TITULOS = { inicio: 'Estás en tu derecho — Las normas peruanas, en palabras claras', diccionario: 'Diccionario — Estás en tu derecho', subir: 'Subir un PDF — Estás en tu derecho' };
+let primera = true;
+function mostrar() {
+  let r = (location.hash.replace(/^#\/?/, '') || 'inicio');
+  const ancla = r === 'consideraciones' ? 'consideraciones' : null;
+  if (ancla) r = 'inicio';
+  if (!TITULOS[r]) r = 'inicio';
+  vistas.forEach((v) => { v.hidden = v.dataset.view !== r; });
+  document.querySelectorAll('[data-nav]').forEach((a) => { if (a.dataset.nav === r) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.title = TITULOS[r];
+  if (ancla) document.getElementById('consideraciones')?.scrollIntoView();
+  else if (!primera || location.hash) { window.scrollTo(0, 0); document.querySelector('[data-view="' + r + '"] h1')?.focus({ preventScroll: true }); }
+  primera = false;
+}
+window.addEventListener('hashchange', mostrar);
+mostrar();
+
+const pdfIn = document.getElementById('pdfInput'), pdfEst = document.getElementById('pdfEstado');
+pdfIn.addEventListener('change', () => {
+  const f = pdfIn.files[0];
+  pdfEst.textContent = f ? 'Elegiste «' + f.name + '». En este prototipo el archivo no se procesa ni se envía: así se vería el paso de carga.' : '';
+});
+</script>
+</body>
+</html>
